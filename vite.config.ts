@@ -6,7 +6,7 @@ import viteReact from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 
 const config = defineConfig({
-	server: { allowedHosts: [".trycloudflare.com"] },
+	server: { allowedHosts: ["dev.cheotmadi.app"] },
 	resolve: { tsconfigPaths: true },
 	plugins: [
 		devtools(),

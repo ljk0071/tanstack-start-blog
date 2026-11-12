@@ -6,7 +6,6 @@
 			"command": "bun run dev",
 			"problemMatcher": [],
 			"label": "bun: dev",
-			"detail": "vite dev --port 3000 --host",
 			"isBackground": true,
 			"group": {
 				"kind": "build",
