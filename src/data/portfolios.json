@@ -1,0 +1,20 @@
+[
+	{
+		"url": "https://teum-archive.pages.dev",
+		"title": "틈 — 어느 복원가의 드라이브",
+		"description": "파일 이름을 추리해 입력하세요. 사진은 되도록 오래 보지 마세요.",
+		"imageUrl": "https://teum-archive.pages.dev/img/og.jpg"
+	},
+	{
+		"url": "https://cheotmadi.app",
+		"title": "첫마디",
+		"description": "어색한 첫마디, 같이 골라요. 상대가 알 만한 이야깃거리를 보여드려요.",
+		"imageUrl": "https://cheotmadi.app/og.png"
+	},
+	{
+		"url": "https://ssobbs13.pp.ua",
+		"title": "its diary · 나만의 조용한 기록",
+		"description": "매일의 마음을 조용히 모아두는 나만의 일기장",
+		"imageUrl": null
+	}
+]

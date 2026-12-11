@@ -39,5 +39,16 @@
 	],
 	"js/ts.preferences.includePackageJsonAutoImports": "on",
 	"css.lint.unknownAtRules": "ignore",
-	"tailwindCSS.classFunctions": ["cn", "cva", "clsx"]
+	"tailwindCSS.classFunctions": [
+		"cn",
+		"cva",
+		"clsx"
+	],
+	"js/ts.tsdk.additionalLocations": [
+		"./node_modules/typescript/bin"
+	],
+	"js/ts.tsdk.promptToUseWorkspaceVersion": true,
+	"js/ts.tsdk.path": "./node_modules/typescript/bin",
+	"js/ts.experimental.useTsgo": true,
+	"tlaplus.tlc.modelChecker.options": "-workers 1 -coverage 1"
 }
